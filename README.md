@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="PyTorch Projects: From tensors and autograd to neural style transfer"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. Newer work is on [the project map](https://sharathsrini.github.io/map/).*
+
 My notes from learning PyTorch, kept as runnable notebooks. They go from the basics of tensors and automatic gradients up to painting one photo in the style of another.
 
 ### Learning path
@@ -36,6 +38,16 @@ Each notebook opens in Google Colab from its "View in Colaboratory" link, or loc
 pip install torch torchvision matplotlib pillow jupyter
 jupyter notebook
 ```
+
+### Credits
+
+These notebooks are mostly other people's lessons, worked through while learning.
+
+- `Pytorch_2.ipynb` and `neural_networks.ipynb` follow the official [PyTorch tutorials](https://github.com/pytorch/tutorials) (BSD 3-Clause).
+- `U-net.py` follows [TernausNet](https://github.com/ternaus/TernausNet) by Vladimir Iglovikov and Alexey Shvets (MIT).
+- `Style_Transfer.ipynb` follows the PyTorch neural style tutorial and a public article about it.
+
+The licence texts are in [`NOTICE`](NOTICE).
 
 ---
 
